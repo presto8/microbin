@@ -25,7 +25,9 @@
  
 </div>
 <div style="float: right; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+  {% if !args.hide_slug %}
   <a href="{{ args.public_path_as_str()  }}/upload/{{pasta.id_as_animals()}}"><i>{{pasta.id_as_animals()}}</i></a>
+  {%- endif %}
   {% if args.public_path_as_str() != "" %}
   <button id="copy-url-button" class="small-button">Copy URL</button>
   {%- endif %}

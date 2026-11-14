@@ -38,6 +38,9 @@ pub struct Args {
     #[clap(long, env = "MICROBIN_HIDE_HEADER")]
     pub hide_header: bool,
 
+    #[clap(long, env = "MICROBIN_HIDE_SLUG")]
+    pub hide_slug: bool,
+
     #[clap(long, env = "MICROBIN_HIDE_LOGO")]
     pub hide_logo: bool,
 
@@ -217,6 +220,7 @@ impl Args {
             footer_text: self.footer_text,
             hide_footer: self.hide_footer,
             hide_header: self.hide_header,
+            hide_slug: self.hide_slug,
             hide_logo: self.hide_logo,
             no_listing: self.no_listing,
             highlightsyntax: self.highlightsyntax,
